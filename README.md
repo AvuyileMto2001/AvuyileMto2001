@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=avuyilemto2001" alt="avuyilemto2001" /></a> </p>
 
-- 🌱 I’m currently learning **building Advanced MVC projectts**
+- 🌱 I’m currently learning **building Advanced MVC projects**
 
 - 👨‍💻 All of my projects are available at [https://github.com/AvuyileMto2001](https://github.com/AvuyileMto2001)
 
